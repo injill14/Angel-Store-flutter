@@ -37,8 +37,9 @@ class _SignUpPageState extends State<SignUpPage> {
                   decoration: const BoxDecoration(
                     gradient: LinearGradient(
                       colors: [
-                        Color(0xFFF72585),
-                        Color(0xFF3A0CA3),
+                        Color(0xFFEC407A),
+                        Color(0xFFFCE4EC),
+                        Color(0xFFEC407A),
                       ],
                       begin: Alignment.centerLeft,
                       end: Alignment.centerRight,
@@ -51,10 +52,10 @@ class _SignUpPageState extends State<SignUpPage> {
                   child: Text(
                     'Create Account',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.montserrat(
+                    style: GoogleFonts.amarante(
                       fontSize: 28,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: Colors.pink[600],
                     ),
                   ),
                 ),
